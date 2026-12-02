@@ -2282,10 +2282,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 1049618504}
   m_HandleRect: {fileID: 174516450}
   m_Direction: 0
-  m_MinValue: -90
-  m_MaxValue: 90
+  m_MinValue: 90
+  m_MaxValue: 270
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 180
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
@@ -3034,10 +3034,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 1521940281}
   m_HandleRect: {fileID: 2038851714}
   m_Direction: 0
-  m_MinValue: 0.5
-  m_MaxValue: 1.5
+  m_MinValue: 10
+  m_MaxValue: 30
   m_WholeNumbers: 0
-  m_Value: 1
+  m_Value: 20
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
@@ -3132,50 +3132,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1356107571}
   m_CullTransparentMesh: 1
---- !u!1 &1367828382
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1367828384}
-  - component: {fileID: 1367828383}
-  m_Layer: 0
-  m_Name: SceneParent
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1367828383
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1367828382}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e5dd1f2bb4947446bd410c6f62976cf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
---- !u!4 &1367828384
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1367828382}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1386371204
 GameObject:
   m_ObjectHideFlags: 0
@@ -3750,7 +3706,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   micVolume: 0
   sampleWindow: 256
-  volumeScale: 1
+  volumeScale: 20
 --- !u!4 &1487377720
 Transform:
   m_ObjectHideFlags: 0
@@ -4445,10 +4401,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 1915259010}
   m_HandleRect: {fileID: 87832787}
   m_Direction: 0
-  m_MinValue: -50
-  m_MaxValue: 50
+  m_MinValue: 1
+  m_MaxValue: 2
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 1.5
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
@@ -5795,5 +5751,4 @@ SceneRoots:
   - {fileID: 1514803958}
   - {fileID: 106494007}
   - {fileID: 1522394649}
-  - {fileID: 1367828384}
   - {fileID: 1113446796}
