@@ -213,9 +213,9 @@ QualitySettings:
     PS4: 3
     PS5: 3
     QNX: 3
-    Server: 2
+    Server: 1
     Stadia: 3
-    Standalone: 2
+    Standalone: 1
     VisionOS: 3
     WebGL: 2
     Windows Store Apps: 3
