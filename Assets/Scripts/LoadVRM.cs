@@ -15,14 +15,17 @@ public class LoadVRM : MonoBehaviour{
 
     private GameObject upperparent;
     private LookController lookcont;
+    private VRMMetaReader metareader;
 
     public void ClickLoadButton(){
         string path = OpenFileDialog.OpenVRMFileDialog();
         LoadVRMModel(path);
     }
 
-    async void LoadVRMModel(string path){
-        if (!File.Exists(path)){
+    async void LoadVRMModel(string path)
+    {
+        if (!File.Exists(path))
+        {
             return;
         }
 
@@ -41,5 +44,8 @@ public class LoadVRM : MonoBehaviour{
 
         lookcont = GetComponent<LookController>();
         lookcont.SetUp();
+
+        metareader = GetComponent<VRMMetaReader>();
+        metareader.ReadVRMMeta();
     }
 }
