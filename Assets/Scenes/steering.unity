@@ -3482,6 +3482,7 @@ GameObject:
   - component: {fileID: 1461330650}
   - component: {fileID: 1461330649}
   - component: {fileID: 1461330651}
+  - component: {fileID: 1461330652}
   m_Layer: 0
   m_Name: VRMLoader
   m_TagString: Untagged
@@ -3529,6 +3530,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7a8517c7bdebb34b9d64fef93aecff2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LookController
+--- !u!114 &1461330652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1461330647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca38b5f3f0a8c44d9b3dac6b1a92cd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1487377718
 GameObject:
   m_ObjectHideFlags: 0
