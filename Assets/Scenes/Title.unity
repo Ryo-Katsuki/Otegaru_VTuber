@@ -286,10 +286,10 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
-    m_FontSize: 20
+    m_FontSize: 18
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 2
+    m_MinSize: 0
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -297,7 +297,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Key&Mouse
+  m_Text: "\u30DE\u30A6\u30B9\u64CD\u4F5C\u30E2\u30FC\u30C9"
 --- !u!222 &172701004
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -588,9 +588,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'OTEGARU
-
-    VTUBER'
+  m_Text: "\u304A\u3066\u304C\u308B\nVTuber"
 --- !u!222 &741115716
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -702,10 +700,10 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
-    m_FontSize: 20
+    m_FontSize: 18
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 2
+    m_MinSize: 0
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -713,7 +711,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Gamepad
+  m_Text: "\u30D1\u30C3\u30C9\u64CD\u4F5C\u30E2\u30FC\u30C9"
 --- !u!222 &843718046
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1006,10 +1004,10 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
-    m_FontSize: 20
+    m_FontSize: 18
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 2
+    m_MinSize: 0
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -1017,9 +1015,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Steering
-
-    (MOZA)'
+  m_Text: "\u30CF\u30F3\u30B3\u30F3\u30E2\u30FC\u30C9\n\uFF08\u5B9F\u9A13\u7684\uFF09"
 --- !u!222 &1715052116
 CanvasRenderer:
   m_ObjectHideFlags: 0
