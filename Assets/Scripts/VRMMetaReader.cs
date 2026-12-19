@@ -4,8 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UniVRM10;
 
-public class VRMMetaReader : MonoBehaviour
-{
+public class VRMMetaReader : MonoBehaviour {
     private GameObject vrmobject;
     private Vrm10Instance instance;
     private VRM10ObjectMeta meta;
@@ -42,7 +41,7 @@ public class VRMMetaReader : MonoBehaviour
         description += "\nクレジット表記:" + meta.CreditNotation;
 
         //デバグ出力
-        Debug.Log(description);
+        //Debug.Log(description);
 
         //出力、送る
         desc.ChangeDesc(description);

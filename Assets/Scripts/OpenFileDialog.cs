@@ -2,8 +2,7 @@ using System;
 using System.Runtime.InteropServices;
 using UnityEngine;
 
-public class OpenFileDialog: MonoBehaviour
-{
+public class OpenFileDialog: MonoBehaviour {
     [DllImport("Comdlg32.dll", SetLastError = true, ThrowOnUnmappableChar = true, CharSet = CharSet.Auto)]
     private static extern bool GetOpenFileName([In, Out] OpenFileName ofn);
 
@@ -35,8 +34,7 @@ public class OpenFileDialog: MonoBehaviour
         public int flagsEx = 0;
     }
 
-    public static string OpenVRMFileDialog()
-    {
+    public static string OpenVRMFileDialog(){
         OpenFileName ofn = new OpenFileName();
         ofn.structSize = Marshal.SizeOf(ofn);
         ofn.filter = "VRM Files\0*.vrm\0All Files\0*.*\0";
@@ -49,8 +47,7 @@ public class OpenFileDialog: MonoBehaviour
         ofn.defExt = "vrm";
         ofn.flags = 0x00080000 | 0x00001000 | 0x00000800 | 0x00000200 | 0x00000008;
 
-        if (GetOpenFileName(ofn))
-        {
+        if (GetOpenFileName(ofn)){
             return ofn.file;
         }
         return string.Empty;

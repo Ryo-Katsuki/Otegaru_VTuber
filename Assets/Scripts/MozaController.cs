@@ -5,8 +5,7 @@ using System;
 using mozaAPI;
 using static mozaAPI.mozaAPI;
 
-public class MozaController : MonoBehaviour
-{
+public class MozaController : MonoBehaviour {
     private HIDData hid_data;
     private ERRORCODE errorcode;
 

@@ -21,14 +21,15 @@ public class LookController : MonoBehaviour {
         udpreceiver = udprec.GetComponent<OpentrackUdpReceiver>();
     }
 
+    //ネックのローカル座標を上書き
     void LateUpdate(){
-        if(vrminstance != null){
+        if (vrminstance != null){
             neck.localRotation = Quaternion.Euler(udpreceiver.GetPitch() * -trackgain, udpreceiver.GetYaw() * trackgain, udpreceiver.GetRoll() * trackgain);
         }
     }
 
+    //トラッキング倍率
     public void SetTrackGain(float newGain){
         trackgain = newGain;
     }
-
 }

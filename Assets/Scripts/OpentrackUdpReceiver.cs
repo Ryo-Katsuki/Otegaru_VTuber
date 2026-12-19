@@ -7,6 +7,7 @@ using UnityEngine;
 public class OpentrackUdpReceiver : MonoBehaviour {
     private UdpClient udpClient;
     private IPEndPoint remoteEndPoint;
+    private const string IP = "127.0.0.1";
     private const int PORT = 4242;
 
     private double x = 0d;
@@ -20,14 +21,12 @@ public class OpentrackUdpReceiver : MonoBehaviour {
 
         try{
             udpClient = new UdpClient(PORT);
-            remoteEndPoint = new IPEndPoint(IPAddress.Parse("127.0.0.1"),PORT);
-
+            remoteEndPoint = new IPEndPoint(IPAddress.Parse(IP),PORT);
         }catch(Exception ex){
             Debug.Log($"UDP Error:{ex}");
         }
 
         udpClient.Client.ReceiveBufferSize = 64;
-
     }
 
     void Update(){

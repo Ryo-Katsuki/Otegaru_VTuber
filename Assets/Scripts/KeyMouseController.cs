@@ -6,10 +6,10 @@ using UnityEngine.InputSystem;
 public class KeyMouseController : MonoBehaviour, VTIAA.IKMAMActions {
     VTIAA actionasset;
 
-    private GameObject rhtarget = null;
-    private GameObject lhtarget = null;
-    private float mousex = 0f;
-    private float mousey = 0f;
+    private GameObject rhtarget;
+    private GameObject lhtarget;
+    private float mousex;
+    private float mousey;
     public float mousegain;
 
     void Awake(){
@@ -30,8 +30,7 @@ public class KeyMouseController : MonoBehaviour, VTIAA.IKMAMActions {
     }
 
     // Update is called once per frame
-    void Update()
-    {
+    void Update(){
         rhtarget.transform.position = new Vector3(mousey * mousegain + 0.1f, 1.1f, mousex * mousegain + 0.3f);
     }
 

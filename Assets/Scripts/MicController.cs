@@ -3,8 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class MicController : MonoBehaviour
-{
+public class MicController : MonoBehaviour {
     private GameObject selector;
     private Dropdown dropdown;
 
@@ -20,34 +19,35 @@ public class MicController : MonoBehaviour
     private bool isRecoding = false;
 
     // Start is called before the first frame update
-    void Start()
-    {
+    void Start(){
         selector = GameObject.Find("MicDropdown");
         dropdown = selector.GetComponent<Dropdown>();
-
+        //マイク存在チェック、割り当て
         if(Microphone.devices.Length == 0){
             return;
         }else{
             SetMicIndex(0);
         }
-
+        //デバイスを総当たり
         foreach(string device in Microphone.devices){
             dropOptions.Add(device);
         }
-
+        //UI更新
         dropdown.AddOptions(dropOptions);
     }
 
     // Update is called once per frame
-    void Update()
-    {
-        if(!isRecoding){
+    void Update(){
+        //有効チェック
+        if (!isRecoding){
             return;
         }
-        if(microphoneClip == null){
+        if (microphoneClip == null){
             return;
         }
+        //メインの処理を呼ぶ
         micVolume = GetCurrentVolume();
+        //クリップ処理
         if(micVolume > 1f){
             micVolume = 1f;
         }
@@ -70,7 +70,6 @@ public class MicController : MonoBehaviour
         }
 
         float rms = Mathf.Sqrt(sum / sampleWindow);
-
 
         return Mathf.Clamp01(rms * volumeScale);
     }
@@ -96,7 +95,6 @@ public class MicController : MonoBehaviour
         if(isRecoding){
             Microphone.End(deviceName);
             isRecoding = false;
-
         }
     }
 }

@@ -4,7 +4,7 @@ using UnityEngine;
 
 [RequireComponent(typeof(Animator))]
 
-public class IKController : MonoBehaviour{
+public class IKController : MonoBehaviour {
     protected Animator animator;
 
     public bool ikActive = true;
@@ -55,8 +55,7 @@ public class IKController : MonoBehaviour{
                     animator.SetIKPosition(AvatarIKGoal.LeftFoot, leftFootObj.transform.position);
                     animator.SetIKRotation(AvatarIKGoal.LeftFoot, leftFootObj.transform.rotation);
                 }
-            }
-            else{
+            }else{
                 animator.SetIKPositionWeight(AvatarIKGoal.RightHand, 0);
                 animator.SetIKRotationWeight(AvatarIKGoal.RightHand, 0);
                 animator.SetIKPositionWeight(AvatarIKGoal.LeftHand, 0);
@@ -65,10 +64,8 @@ public class IKController : MonoBehaviour{
                 animator.SetIKRotationWeight(AvatarIKGoal.RightFoot, 0);
                 animator.SetIKPositionWeight(AvatarIKGoal.LeftFoot, 0);
                 animator.SetIKRotationWeight(AvatarIKGoal.LeftFoot, 0);
-            }
+            }//LookAtはしない
             animator.SetLookAtWeight(0);
         }
-
     }
-
 }
